@@ -1,9 +1,11 @@
 .idea
 .venv
 .env
+*-key.json
 data/
 __pycache__/
 *.pyc
 .DS_Store
+precedent/
 final_run/outputs/
 final_run/outputs_smoke/
